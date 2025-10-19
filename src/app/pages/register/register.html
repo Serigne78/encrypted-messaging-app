@@ -1,0 +1,44 @@
+ <div style=" height: 100%; display: flex; justify-content: center; align-items: center;">
+ <div class="glass-container">
+        <div class="tabs">
+            <div class="tab">
+                <a routerLink="/login" style="color: rgba(255, 255, 255, 0.4); text-decoration: none;" >Login</a>
+            </div>
+            <div class="tab active">Register</div>
+        </div>
+
+        <form>
+            <div class="form-group">
+                <input type="text" placeholder="Username" required>
+            </div>
+
+           
+
+            <div class="form-group">
+                <div class="input-wrapper">
+                    <input type="password" id="password" placeholder="Password" required>
+                    <span class="input-icon" onclick="togglePassword('password')">👁️</span>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <div class="input-wrapper">
+                    <input type="password" id="confirmPassword" placeholder="Confirm password" required>
+                    <span class="input-icon" onclick="togglePassword('confirmPassword')">👁️</span>
+                </div>
+            </div>
+
+            <div class="checkbox-group">
+                <input type="checkbox" id="terms" required>
+                <label for="terms" class="checkbox-label">J'accepte les conditions</label>
+            </div>
+
+            <button type="submit" class="submit-btn">Créer un compte</button>
+
+            <p class="footer-text">
+                Vous avez déjà un compte <span> <a routerLink="/login">Se connecter</a></span>
+            </p>
+        </form>
+    </div>
+
+</div>
